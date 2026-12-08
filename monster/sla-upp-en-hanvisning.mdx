@@ -7,7 +7,7 @@ Det enklaste mönstret: du har en hänvisning och vill läsa paragrafen.
 
 <Steps>
   <Step title="Slå upp hänvisningen">
-    [`resolve_citation`](/mcp-verktyg/referens/resolve_citation) tar en hänvisning med SFS-nummer, till exempel `36 § lagen (1915:218) om avtal och andra rättshandlingar på förmögenhetsrättens område`, eller en GDPR-artikel.
+    [`resolve_citation`](/mcp-verktyg/referens/resolve_citation) tar en hänvisning med SFS-nummer eller ett vanligt kortnamn, till exempel `36 § lagen (1915:218)` eller `36 § avtalslagen`, eller en GDPR-artikel.
   </Step>
   <Step title="Läs alla lydelser">
     [`get_provision`](/mcp-verktyg/referens/get_provision) med `sfs_number` och `section` (och `chapter` om lagen har kapitel) ger varje lydelse som finns i samlingen.
@@ -17,4 +17,4 @@ Det enklaste mönstret: du har en hänvisning och vill läsa paragrafen.
   </Step>
 </Steps>
 
-<Note>Kortnamn som ”avtalslagen” känns inte alltid igen av `resolve_citation`. Ange SFS-numret, eller låt chatten hitta lagen med [`search_law`](/mcp-verktyg/referens/search_law) först.</Note>
+<Note>Känner verktyget inte igen namnet svarar det `unknown_law`. Ange då SFS-numret, eller låt chatten hitta lagen med [`search_law`](/mcp-verktyg/referens/search_law) först.</Note>
