@@ -1,0 +1,43 @@
+---
+title: "Skillbyggaren"
+description: "Gör byråns återkommande arbetsmoment till en egen skill, där varje rättsregel knyts till en källa som lästs i Rättskälla."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>0.1.0-alpha.8</Badge> <Badge>AGPL-3.0-only</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Alpha – inte juridiskt granskad.** Ingen jurist har granskat skillen än. Använd resultatet som underlag för din egen granskning, inte som slutsats.</Warning>
+
+- **För:** Advokatbyråer, bolagsjurister, legal operations
+- **Version:** `0.1.0-alpha.8`
+- **Licens:** AGPL-3.0-only
+- **Mall för resultatet:** `assets/skill-draft.md`
+
+## Verktyg som skillen använder
+
+- [`additional_sources_status`](/mcp-verktyg/referens/additional_sources_status)
+- [`case_law_status`](/mcp-verktyg/referens/case_law_status)
+- [`get_case_law`](/mcp-verktyg/referens/get_case_law)
+- [`get_eu_provision`](/mcp-verktyg/referens/get_eu_provision)
+- [`get_jo_decision`](/mcp-verktyg/referens/get_jo_decision)
+- [`get_provision`](/mcp-verktyg/referens/get_provision)
+- [`get_transitional_provisions`](/mcp-verktyg/referens/get_transitional_provisions)
+- [`list_sources`](/mcp-verktyg/referens/list_sources)
+- [`resolve_citation`](/mcp-verktyg/referens/resolve_citation)
+- [`search_case_law`](/mcp-verktyg/referens/search_case_law)
+- [`search_eu_law`](/mcp-verktyg/referens/search_eu_law)
+- [`search_jo_decisions`](/mcp-verktyg/referens/search_jo_decisions)
+- [`search_law`](/mcp-verktyg/referens/search_law)
+- [`verify_answer`](/mcp-verktyg/referens/verify_answer)
+
+## Beskrivning i skillen
+
+AI-chatten läser den här texten för att avgöra när skillen ska användas.
+
+> Gör byråns eller rättsavdelningens återkommande arbetsmoment till en skill som använder Rättskälla. Use when a lawyer wants to turn a recurring legal workflow (a checklist, a review routine, a standard memo, how a senior corrects a junior's draft) into a reusable skill another lawyer or AI agent can run on a new matter. Produces a SKILL.md, one output template and a test report. Never puts client data in the skill and never writes law from memory into it.
+
+## Var finns den?
+
+Skillen är inte publicerad än och finns bara i Rättskällas privata repo. Läs [hur skills installeras](/skills/installera) inför att de släpps.
