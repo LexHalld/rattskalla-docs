@@ -1,0 +1,18 @@
+---
+title: "MCP-verktyg och skills"
+description: "Verktygen hämtar källor. Skills beskriver hur ett helt juridiskt arbete ska gå till."
+---
+
+| | MCP-verktyg | Skill |
+| --- | --- | --- |
+| Vad det är | En funktion som chatten kan anropa | En arbetsbeskrivning som chatten läser |
+| Gör | Söker, läser och kontrollerar källor | Talar om i vilken ordning, och hur resultatet ska se ut |
+| Exempel | [`get_provision`](/mcp-verktyg/referens/get_provision) läser en paragraf | [Hänvisningskontroll](/skills/referens/rattskalla-citation-check) granskar alla hänvisningar i en PM |
+| Var det körs | På Rättskällas server | I din AI-chatt |
+| Kräver | En anslutning till Rättskälla | En anslutning till Rättskälla, och att skillen är installerad |
+
+## Varför båda?
+
+Ett verktyg svarar på en fråga i taget. Ett juridiskt arbete består av många frågor i rätt ordning: läs lagrummet, kolla övergångsbestämmelserna, sök praxis, kontrollera citaten, redovisa vad som saknas. En skill håller ihop det, så att chatten inte hoppar över ett steg och så att resultatet får samma form varje gång.
+
+En skill innehåller inga program. Den är text: instruktioner och en mall för resultatet.

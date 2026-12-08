@@ -1,0 +1,22 @@
+---
+title: "Granska en inlaga"
+description: "Kontrollera varje hänvisning i en färdig PM eller inlaga, utan att någon AI bedömer texten."
+---
+
+När texten redan är skriven, av en människa eller en AI, använder du [`check_document`](/mcp-verktyg/referens/check_document). Verktyget letar upp hänvisningar med fasta mönster, inte med AI.
+
+<Steps>
+  <Step title="Skicka texten exakt som den är skriven">
+    Rätta inga hänvisningar först. Högst 40 000 tecken per anrop. Längre texter skickas i delar.
+  </Step>
+  <Step title="Läs resultatet per hänvisning">
+    Varje hänvisning får ett av fyra utfall: `found`, `not_found`, `needs_review` eller `not_checkable`, med källtexten bredvid meningen som hänvisar till den.
+  </Step>
+  <Step title="Jämför själv">
+    `found` betyder att källan finns i samlingen, inte att den stöder texten. Läs källtexten bredvid meningen.
+  </Step>
+</Steps>
+
+Verktyget hittar lagrum, rättsfallsreferenser, målnummer, GDPR-artiklar och förarbeten.
+
+<Note>På en anslutning över nätet lämnar texten datorn. Använd en lokal anslutning för konfidentiella dokument.</Note>

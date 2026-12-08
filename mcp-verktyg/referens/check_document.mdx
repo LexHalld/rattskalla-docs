@@ -1,0 +1,32 @@
+---
+title: "check_document"
+sidebarTitle: "check_document"
+description: "Kontrollerar varje hänvisning i en färdig inlaga eller PM, utan AI."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Kontroll</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="text" type="string" required>
+The document text exactly as written, at most 40,000 characters. Do not correct or reformat citations. Send a longer document in parts.
+
+*Minst 1 tecken, högst 40 000 tecken.*
+</ParamField>
+
+<ParamField body="offset" type="int" default="0">
+Index of the first citation to return. Pass next_offset with the same text to read on.
+
+*Minst 0, högst 100 000.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Check every citation in a finished document, such as a pleading or memo, with no AI judgement involved. Finds statute sections, case references, case numbers, GDPR articles and preparatory works by fixed patterns, looks each one up in this collection and compares quoted passages with the source cited beside them. Each citation is found, not_found, needs_review or not_checkable, with the source text beside the sentence citing it. found means the source exists here, not that it supports the document; compare them yourself. On a hosted connection the text leaves this computer for that server; use a local connection for confidential documents.

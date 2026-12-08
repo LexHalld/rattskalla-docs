@@ -1,0 +1,68 @@
+---
+title: "verify_answer"
+sidebarTitle: "verify_answer"
+description: "Prövar ett färdigt AI-svar: finns källorna, och står citaten där ordagrant?"
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Kontroll</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="claims" type="list[AnswerClaim]" required>
+*Minst 1 st, högst 30 st.*
+</ParamField>
+
+<ParamField body="relevant_date" type="date">
+Date the claims concern, for example the contract date.
+</ParamField>
+
+<ParamField body="draft" type="string">
+The full answer. With it the tool reports sentences no claim covers and citations no source accounts for, so give every sentence a claim. Without it the result is only_listed_claims_checked. Omit it for confidential material on hosted connections.
+
+*Högst 40 000 tecken.*
+</ParamField>
+
+## Objekt i parametrarna
+
+### `AnswerClaim`
+
+One sentence or proposition from the drafted answer.
+
+| Fält | Typ | Beskrivning |
+| --- | --- | --- |
+| `id` (krävs) | `string` |  |
+| `text` (krävs) | `string` | The claim, copied exactly from draft when a draft is sent. A user_fact or framing claim may span several sentences or a paragraph. |
+| `kind` (krävs) | `"legal" \| "user_fact" \| "framing"` | legal needs sources; user_fact and framing are not checked. |
+| `sources` | `list[SourceReference]` |  |
+
+### `SourceReference`
+
+One cited source and the exact passage the claim relies on.
+
+| Fält | Typ | Beskrivning |
+| --- | --- | --- |
+| `type` (krävs) | `"sfs" \| "gdpr" \| "case" \| "jo" \| "preparatory_work"` |  |
+| `quote` | `string` | Exact text copied from the source, at least 20 characters and four words. Mark omissions with …. Required for verification. |
+| `sfs_number` | `string` | sfs: SFS number, for example 1990:931. |
+| `chapter` | `string` | sfs: chapter without kap., empty if the statute has no chapters. |
+| `section` | `string` | sfs: section without §, for example 19 or 2a. |
+| `citation` | `string` | sfs: alternatively one explicit citation, for example 2 kap. 1 § TF. preparatory_work: for example prop. 1988/89:76. |
+| `part` | `"" \| "article" \| "recital"` | gdpr: article (default) or recital. |
+| `number` | `string` | gdpr: article or recital number. |
+| `version` | `"" \| "32016R0679" \| "02016R0679-20160504"` | gdpr: optional version identifier. |
+| `subdivision` | `string` | gdpr: cited point such as 1 f; checked against the whole article. |
+| `publication_id` | `string` | case: publication UUID from search_case_law. |
+| `reference` | `string` | case: report reference, for example NJA 2019 s. 807. |
+| `decision_id` | `string` | jo: decision id from search_jo_decisions, for example jo-3011-2026. |
+| `page` | `int` | preparatory_work: printed page number. |
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Check a drafted answer before delivering it. List every legal claim the answer makes, not a selection: the result covers only what you send. For each legal claim, verifies that every cited source resolves in this collection and that each quote appears in it exactly, with wording scope and speaker labels (majority, possible lower court, dissent, rapporteur). Returns delivery_check: ready_for_review (the whole draft was covered and nothing blocks), only_listed_claims_checked (no draft was sent, so the rest of the answer is unchecked) or revise_before_delivery. End the answer with the returned report_line in the answer's language, unchanged. It does not judge whether a quote supports the claim or whether the law applies. Fix blocking results and call at most once more.

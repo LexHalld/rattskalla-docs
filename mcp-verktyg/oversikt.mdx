@@ -1,0 +1,53 @@
+---
+title: "Alla verktyg"
+description: "Rättskällas tjugo MCP-verktyg i fem grupper. Referenssidorna genereras ur koden."
+---
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+Alla verktyg läser bara. Inget av dem ändrar något, och bara [`check_source_freshness`](/mcp-verktyg/referens/check_source_freshness) hämtar något utanför samlingen. Referenssidorna skrivs om från koden varje gång dokumentationen uppdateras, så parametrarna är alltid de som servern faktiskt tar emot.
+
+## Lagtext
+
+| Verktyg | Gör |
+| --- | --- |
+| [`search_law`](/mcp-verktyg/referens/search_law) | Söker i svensk lagtext, i hela samlingen eller inom en lag |
+| [`get_provision`](/mcp-verktyg/referens/get_provision) | Läser en paragraf, med alla lydelser som finns |
+| [`resolve_citation`](/mcp-verktyg/referens/resolve_citation) | Slår upp en hänvisning till en paragraf eller en GDPR-artikel |
+| [`get_transitional_provisions`](/mcp-verktyg/referens/get_transitional_provisions) | Läser övergångsbestämmelserna till en lag |
+| [`list_sources`](/mcp-verktyg/referens/list_sources) | Listar lagarna i samlingen |
+| [`check_source_freshness`](/mcp-verktyg/referens/check_source_freshness) | Jämför den lokala texten med riksdagens webbplats |
+
+## Rättsfall
+
+| Verktyg | Gör |
+| --- | --- |
+| [`search_case_law`](/mcp-verktyg/referens/search_case_law) | Söker i referat och utvalda vägledande avgöranden |
+| [`get_case_law`](/mcp-verktyg/referens/get_case_law) | Läser ett avgörande, med sidhänvisningar |
+| [`case_law_for_statute`](/mcp-verktyg/referens/case_law_for_statute) | Hittar rättsfall vars uppgifter nämner en lag |
+| [`case_law_status`](/mcp-verktyg/referens/case_law_status) | Visar vad som finns och vad som saknas |
+
+## EU och JO
+
+| Verktyg | Gör |
+| --- | --- |
+| [`search_eu_law`](/mcp-verktyg/referens/search_eu_law) | Söker i GDPR på svenska |
+| [`get_eu_provision`](/mcp-verktyg/referens/get_eu_provision) | Läser en artikel eller ett skäl i GDPR |
+| [`search_jo_decisions`](/mcp-verktyg/referens/search_jo_decisions) | Söker i ett urval JO-beslut |
+| [`get_jo_decision`](/mcp-verktyg/referens/get_jo_decision) | Läser ett JO-beslut |
+| [`jo_decisions_for_provision`](/mcp-verktyg/referens/jo_decisions_for_provision) | Hittar JO-beslut som hänvisar till en paragraf |
+| [`additional_sources_status`](/mcp-verktyg/referens/additional_sources_status) | Visar exakt vad som finns av JO och EU-rätt |
+
+## Kontroll
+
+| Verktyg | Gör |
+| --- | --- |
+| [`verify_answer`](/mcp-verktyg/referens/verify_answer) | Prövar ett färdigt AI-svar mot källorna |
+| [`check_document`](/mcp-verktyg/referens/check_document) | Kontrollerar varje hänvisning i en inlaga, utan AI |
+
+## Forskning
+
+| Verktyg | Gör |
+| --- | --- |
+| [`research_swedish_law`](/mcp-verktyg/referens/research_swedish_law) | Söker i lag och rättsfall samtidigt |
+| [`semantic_index_status`](/mcp-verktyg/referens/semantic_index_status) | Visar hur sökindexet är byggt |

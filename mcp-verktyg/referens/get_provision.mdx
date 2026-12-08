@@ -1,0 +1,38 @@
+---
+title: "get_provision"
+sidebarTitle: "get_provision"
+description: "Läser en paragraf, med alla lydelser som finns i samlingen."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Lagtext</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="sfs_number" type="string" required>
+Exact source SFS identifier, for example 2018:218.
+
+*Minst 1 tecken, högst 100 tecken.*
+</ParamField>
+
+<ParamField body="section" type="string" required>
+Section identifier without §, for example 3 or 2a.
+
+*Minst 1 tecken, högst 32 tecken.*
+</ParamField>
+
+<ParamField body="chapter" type="string">
+Chapter identifier without kap.; empty returns matches across chapters.
+
+*Högst 32 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Get all local matching wordings, e.g. sfs_number='2018:218', chapter='1', section='3'. Use citation_url for clickable primary-source links. Preserve multiple matches and their notices. Inspect transitional_provisions and use its read_with tool to read document-level transition text; this does not choose a legally applicable version.

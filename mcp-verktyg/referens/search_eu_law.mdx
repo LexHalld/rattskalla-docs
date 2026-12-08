@@ -1,0 +1,34 @@
+---
+title: "search_eu_law"
+sidebarTitle: "search_eu_law"
+description: "Söker i dataskyddsförordningen (GDPR) på svenska."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>EU och JO</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="query" type="string" required>
+Swedish question or search terms; nonblank, at most 4000 characters.
+
+*Minst 1 tecken, högst 4 000 tecken.*
+</ParamField>
+
+<ParamField body="limit" type="int" default="5">
+*Minst 1, högst 20.*
+</ParamField>
+
+<ParamField body="part" type="&quot;&quot; | &quot;article&quot; | &quot;recital&quot;" />
+
+<ParamField body="version" type="&quot;&quot; | &quot;32016R0679&quot; | &quot;02016R0679-20160504&quot;" />
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Search Swedish GDPR only, by keyword. Default: consolidated articles and original recitals; explicit CELEX selects one version. Not EU judgments, other EU acts, SFS or JO. Read the identified unit and preserve version warnings.

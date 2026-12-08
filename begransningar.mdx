@@ -1,0 +1,22 @@
+---
+title: "Begränsningar och integritet"
+description: "Vad Rättskälla inte gör, och vad som lämnar din dator när du använder det."
+---
+
+## Kan chatten ha fel?
+
+Ja. Samlingen är inte fullständig, och texterna hämtades vid ett visst datum. Att chatten hittar en text betyder inte att den gäller i dag eller passar din situation. Chatten kan också läsa fel eller dra fel slutsats.
+
+Kontrollverktygen [`verify_answer`](/mcp-verktyg/referens/verify_answer) och [`check_document`](/mcp-verktyg/referens/check_document) prövar att källan finns och att citatet står där ordagrant. De bedömer inte om källan stöder påståendet eller om lagen är tillämplig. Det gör du.
+
+## Vad lämnar min dator?
+
+- När du använder en AI-chatt skickas din fråga till företaget bakom chatten.
+- När chatten använder Rättskälla får Rättskälla det som chatten skickar: oftast sökord eller en hänvisning, ibland en hel text att kontrollera.
+- [`check_source_freshness`](/mcp-verktyg/referens/check_source_freshness) hämtar dessutom en sida från riksdagen.se.
+
+Ta bort personuppgifter innan du klistrar in en text, till exempel med [Maskera personuppgifter](https://rattskalla-vercel-pilot.vercel.app/verktyg/maskera/) i verktygslådan.
+
+## Inte juridisk rådgivning
+
+Rättskälla och skills är forskningsstöd. Ingen jurist har granskat svaren, verktygen eller skills. Läs källan själv och anlita en jurist när det spelar roll.

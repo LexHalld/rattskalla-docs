@@ -1,0 +1,34 @@
+---
+title: "search_case_law"
+sidebarTitle: "search_case_law"
+description: "Söker i rättsfallsreferat och utvalda vägledande avgöranden."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Rättsfall</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="query" type="string" required>
+Swedish question or search terms; nonblank, at most 4000 characters.
+
+*Minst 1 tecken, högst 4 000 tecken.*
+</ParamField>
+
+<ParamField body="limit" type="int" default="10">
+Maximum number of results, from 1 to 50.
+
+*Minst 1, högst 50.*
+</ParamField>
+
+<ParamField body="publication_form" type="&quot;&quot; | &quot;REFERAT&quot; | &quot;DOM_ELLER_BESLUT&quot;" />
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Keyword-search imported case reports and selected guiding judgments/decisions. Returns matching excerpts, publication type and source links; filter with publication_form. Read get_case_law for context and PDF page provenance. Coverage, text and legal applicability are not verified.

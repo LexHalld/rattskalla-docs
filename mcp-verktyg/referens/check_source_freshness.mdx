@@ -1,0 +1,28 @@
+---
+title: "check_source_freshness"
+sidebarTitle: "check_source_freshness"
+description: "Jämför den lokala lagtexten med riksdagens webbplats i dag."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Lagtext</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+<Note>Det här verktyget hämtar från riksdagen.se. Frågan lämnar datorn.</Note>
+
+## Parametrar
+
+<ParamField body="sfs_number" type="string" required>
+Exact source SFS identifier, for example 2018:218.
+
+*Minst 1 tecken, högst 100 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Fetch one Riksdagen page and compare extracted source text with the local import. This does not verify whether a provision is legally in force; the request leaves the computer.

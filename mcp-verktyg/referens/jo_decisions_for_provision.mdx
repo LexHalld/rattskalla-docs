@@ -1,0 +1,46 @@
+---
+title: "jo_decisions_for_provision"
+sidebarTitle: "jo_decisions_for_provision"
+description: "Hittar utvalda JO-beslut som hänvisar till en paragraf."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>EU och JO</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="sfs_number" type="string" required />
+
+<ParamField body="chapter" type="string" required>
+*Högst 4 tecken.*
+</ParamField>
+
+<ParamField body="section" type="string" required>
+*Minst 1 tecken, högst 6 tecken.*
+</ParamField>
+
+<ParamField body="role" type="&quot;&quot; | &quot;jo_assessment&quot; | &quot;legal_framework&quot; | &quot;reported_statement&quot;" />
+
+<ParamField body="limit" type="int" default="5">
+*Minst 1, högst 10.*
+</ParamField>
+
+<ParamField body="offset" type="int" default="0">
+*Minst 0, högst 9 223 372 036 854 775 807.*
+</ParamField>
+
+<ParamField body="expected_version" type="string">
+Version returned by offset 0; required for offset &gt; 0. On content_changed discard earlier pages and restart at offset 0.
+
+*Högst 64 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Find selected JO citations to one SFS provision, with exact evidence and PDF pages. Use e.g. 2009:400, chapter 6, section 3; empty chapter for FL. Keep role, context and treatment: not_applicable_in_case means JO discusses why it does not apply in that case. Links are assistant-reviewed, not an exhaustive or independently verified precedent index. Follow next_offset with expected_version.

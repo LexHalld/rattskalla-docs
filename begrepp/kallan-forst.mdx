@@ -1,0 +1,22 @@
+---
+title: "Källan först"
+description: "Varför Rättskälla läser texten innan chatten svarar, och vad en kontroll faktiskt bevisar."
+---
+
+Rättskälla bygger på en regel: chatten ska läsa källan innan den påstår något om den, och du ska kunna läsa samma källa efter.
+
+## Varje svar har en väg tillbaka
+
+När ett verktyg hittar en paragraf kommer texten med en länk, `citation_url`, till rätt paragraf på riksdagens webbplats. Domar och JO-beslut kommer med hänvisningar till sidorna i originalets PDF, så att du kan se var texten står.
+
+## En lag kan ha flera lydelser
+
+När en lag ändras kan samlingen innehålla mer än en lydelse av samma paragraf. [`get_provision`](/mcp-verktyg/referens/get_provision) visar alla, med övergångsbestämmelserna bredvid. Rättskälla väljer inte vilken lydelse som gällde vid en viss tidpunkt, eftersom det kräver en bedömning av datum och ändringar.
+
+## Vad en kontroll bevisar
+
+[`verify_answer`](/mcp-verktyg/referens/verify_answer) prövar två saker för varje påstående: att källan finns i samlingen och att citatet står där ordagrant. Den visar också vem i en dom som sa det, till exempel majoriteten eller en skiljaktig domare.
+
+Den bevisar inte att citatet stöder påståendet, eller att lagen gäller i ditt fall. En kontroll som går igenom betyder att du kan börja granska, inte att du är klar.
+
+<Note>Sökträffar sorteras efter hur väl de matchar orden i frågan. Ordningen är ingen bedömning av vilken källa som är viktigast.</Note>

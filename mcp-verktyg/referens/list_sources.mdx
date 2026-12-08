@@ -1,0 +1,34 @@
+---
+title: "list_sources"
+sidebarTitle: "list_sources"
+description: "Listar lagarna i samlingen och vad som saknas."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Lagtext</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="limit" type="int" default="100">
+*Minst 1, högst 100.*
+</ParamField>
+
+<ParamField body="offset" type="int" default="0">
+*Minst 0, högst 9 223 372 036 854 775 807.*
+</ParamField>
+
+<ParamField body="expected_version" type="string">
+Version returned by offset 0; required for offset &gt; 0. On content_changed discard earlier pages and restart at offset 0.
+
+*Högst 64 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> List imported statute documents and coverage limitations. Follow next_offset until null to read subsequent pages; this list excludes court reports.

@@ -1,0 +1,23 @@
+---
+title: "Kontrollera ett AI-svar"
+description: "Låt chatten pröva sitt eget svar mot källorna innan du läser det."
+---
+
+Det viktigaste mönstret. Chatten skriver ett svar, delar upp det i påståenden och skickar alla till [`verify_answer`](/mcp-verktyg/referens/verify_answer) innan svaret lämnas ut.
+
+<Steps>
+  <Step title="Dela upp svaret i påståenden">
+    Varje mening blir ett påstående med `kind`: `legal` för juridiska påståenden, `user_fact` för det du berättat och `framing` för inledning och avrundning. Bara `legal` kontrolleras.
+  </Step>
+  <Step title="Ge varje juridiskt påstående en källa och ett citat">
+    Citatet ska vara kopierat ordagrant ur källan, minst fyra ord. Utan citat kan inget kontrolleras.
+  </Step>
+  <Step title="Skicka hela svaret som draft">
+    Med `draft` rapporterar verktyget också meningar som inget påstående täcker och hänvisningar som ingen källa förklarar. Utan `draft` blir resultatet `only_listed_claims_checked`.
+  </Step>
+  <Step title="Rätta och avsluta med report_line">
+    Vid `revise_before_delivery` rättar chatten och kontrollerar högst en gång till. Svaret avslutas med raden `report_line`, oförändrad, så att du ser vad som faktiskt kontrollerades.
+  </Step>
+</Steps>
+
+<Warning>Ett godkänt resultat betyder att källorna finns och citaten stämmer. Det betyder inte att källan stöder påståendet. Det bedömer du.</Warning>

@@ -1,0 +1,42 @@
+---
+title: "get_transitional_provisions"
+sidebarTitle: "get_transitional_provisions"
+description: "Läser övergångsbestämmelserna till en lag."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Lagtext</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="sfs_number" type="string" required>
+Exact source SFS identifier, for example 2018:218.
+
+*Minst 1 tecken, högst 100 tecken.*
+</ParamField>
+
+<ParamField body="offset" type="int" default="0">
+*Minst 0, högst 9 223 372 036 854 775 807.*
+</ParamField>
+
+<ParamField body="length" type="int" default="12000">
+Maximum total body characters per page.
+
+*Minst 1, högst 12 000.*
+</ParamField>
+
+<ParamField body="expected_version" type="string">
+Version returned by offset 0; required for offset &gt; 0. On content_changed discard earlier pages and restart at offset 0.
+
+*Högst 64 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Read imported document-level transitional provisions. Offset counts body characters across chunks, without separators; follow next_offset until null. Results retain source links, dates, part numbers and full-chunk hashes. No indexed text does not prove absence in the source. No section relevance, historical coverage or legal applicability is verified.

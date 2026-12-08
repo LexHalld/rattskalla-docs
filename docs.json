@@ -1,54 +1,154 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "themeVersion": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "Rättskälla",
+  "description": "Rättskälla låter din AI-chatt läsa svensk lag och rättspraxis innan den svarar.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#14532D",
+    "light": "#7BC79A",
+    "dark": "#14532D"
   },
   "favicon": "/favicon.svg",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "appearance": {
+    "default": "light"
+  },
+  "search": {
+    "prompt": "Sök i dokumentationen"
+  },
   "navigation": {
-    "pages": [
+    "tabs": [
       {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
+        "tab": "Kom igång",
+        "groups": [
+          {
+            "group": "Kom igång",
+            "pages": [
+              "index",
+              "snabbstart",
+              "vad-finns-med",
+              "begransningar"
+            ]
+          },
+          {
+            "group": "Begrepp",
+            "pages": [
+              "begrepp/kallan-forst",
+              "begrepp/verktyg-och-skills"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "MCP-verktyg",
+        "groups": [
+          {
+            "group": "Översikt",
+            "pages": [
+              "mcp-verktyg/oversikt"
+            ]
+          },
+          {
+            "group": "Lagtext",
+            "pages": [
+              "mcp-verktyg/referens/search_law",
+              "mcp-verktyg/referens/get_provision",
+              "mcp-verktyg/referens/resolve_citation",
+              "mcp-verktyg/referens/get_transitional_provisions",
+              "mcp-verktyg/referens/list_sources",
+              "mcp-verktyg/referens/check_source_freshness"
+            ]
+          },
+          {
+            "group": "Rättsfall",
+            "pages": [
+              "mcp-verktyg/referens/search_case_law",
+              "mcp-verktyg/referens/get_case_law",
+              "mcp-verktyg/referens/case_law_for_statute",
+              "mcp-verktyg/referens/case_law_status"
+            ]
+          },
+          {
+            "group": "EU och JO",
+            "pages": [
+              "mcp-verktyg/referens/search_eu_law",
+              "mcp-verktyg/referens/get_eu_provision",
+              "mcp-verktyg/referens/search_jo_decisions",
+              "mcp-verktyg/referens/get_jo_decision",
+              "mcp-verktyg/referens/jo_decisions_for_provision",
+              "mcp-verktyg/referens/additional_sources_status"
+            ]
+          },
+          {
+            "group": "Kontroll",
+            "pages": [
+              "mcp-verktyg/referens/verify_answer",
+              "mcp-verktyg/referens/check_document"
+            ]
+          },
+          {
+            "group": "Forskning",
+            "pages": [
+              "mcp-verktyg/referens/research_swedish_law",
+              "mcp-verktyg/referens/semantic_index_status"
+            ]
+          },
+          {
+            "group": "Mönster",
+            "pages": [
+              "monster/sla-upp-en-hanvisning",
+              "monster/kontrollera-ett-ai-svar",
+              "monster/granska-en-inlaga"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Skills",
+        "groups": [
+          {
+            "group": "Översikt",
+            "pages": [
+              "skills/oversikt",
+              "skills/installera"
+            ]
+          },
+          {
+            "group": "Skills",
+            "pages": [
+              "skills/referens/rattskalla-case-digest",
+              "skills/referens/rattskalla-citation-check",
+              "skills/referens/rattskalla-legal-research",
+              "skills/referens/rattskalla-matter-triage"
+            ]
+          }
         ]
       }
     ],
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
+          "anchor": "Verktygslådan",
+          "href": "https://rattskalla-vercel-pilot.vercel.app/verktyg/",
+          "icon": "toolbox"
         }
       ]
     }
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Intresseanmälan",
+        "href": "/snabbstart#intresseanmalan"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Prova verktygslådan",
+      "href": "https://rattskalla-vercel-pilot.vercel.app/verktyg/"
     }
   },
   "contextual": {
@@ -57,17 +157,24 @@
       "view",
       "chatgpt",
       "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+      "mcp"
     ]
   },
   "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    "links": [
+      {
+        "header": "Rättskälla",
+        "items": [
+          {
+            "label": "Verktygslådan",
+            "href": "https://rattskalla-vercel-pilot.vercel.app/verktyg/"
+          },
+          {
+            "label": "Begränsningar",
+            "href": "/begransningar"
+          }
+        ]
+      }
+    ]
   }
 }

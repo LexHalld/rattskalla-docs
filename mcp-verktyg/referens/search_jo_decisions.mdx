@@ -1,0 +1,30 @@
+---
+title: "search_jo_decisions"
+sidebarTitle: "search_jo_decisions"
+description: "Söker i ett litet urval av JO-beslut."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>EU och JO</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="query" type="string" required>
+Swedish question or search terms; nonblank, at most 4000 characters.
+
+*Minst 1 tecken, högst 4 000 tecken.*
+</ParamField>
+
+<ParamField body="limit" type="int" default="5">
+*Minst 1, högst 20.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Keyword search in a small, explicitly bounded JO decision selection. JO supervision is separate from court case law. Search snippets and source tags do not prove a provision-level legal holding. Use get_jo_decision and inspect source PDFs.

@@ -1,0 +1,27 @@
+---
+title: "Vad är en skill?"
+description: "Fyra arbetsflöden för juridiskt arbete med svensk rätt, byggda ovanpå Rättskällas verktyg."
+---
+
+<Warning>**Alpha – inte juridiskt granskad.** Skills är i version `0.1.0-alpha.8` och har inte granskats av en jurist. De är inte publicerade än.</Warning>
+
+En skill är en arbetsbeskrivning som din AI-chatt läser när en uppgift passar: hur arbetet ska gå till, vilka Rättskälla-verktyg som behövs och hur resultatet ska se ut. Instruktionerna är på engelska med svenska exempel, och chatten svarar på ditt språk.
+
+Varje skill är en mapp med en `SKILL.md`, en mall för resultatet och valfri metadata. Inget program körs när en skill läses in. Formatet följer [Agent Skills-specifikationen](https://agentskills.io/specification).
+
+<CardGroup cols={2}>
+  <Card title="Juridisk utredning" icon="scale-balanced" href="/skills/referens/rattskalla-legal-research">
+    Ett PM om svensk rätt, med stöd, motstridiga indikationer och det som saknas.
+  </Card>
+  <Card title="Hänvisningskontroll" icon="magnifying-glass" href="/skills/referens/rattskalla-citation-check">
+    Lagrum, citat och påståenden i ett utkast, bedömda på fyra punkter var för sig.
+  </Card>
+  <Card title="Ärendetriage" icon="folder-open" href="/skills/referens/rattskalla-matter-triage">
+    Tidslinje, parter, bevisluckor och förslag på granskning för ett nytt ärende.
+  </Card>
+  <Card title="Rättsfallskoncentrat" icon="file-lines" href="/skills/referens/rattskalla-case-digest">
+    Ett avgörande på en sida: bakgrund, rättsfråga, lösning och kommentar.
+  </Card>
+</CardGroup>
+
+Skill-sidorna genereras ur skill-biblioteket, så version, målgrupp och verktyg är alltid de som står i skillen.

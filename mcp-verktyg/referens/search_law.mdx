@@ -1,0 +1,40 @@
+---
+title: "search_law"
+sidebarTitle: "search_law"
+description: "Söker i svensk lagtext, i hela samlingen eller inom en lag."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>Lagtext</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="query" type="string" required>
+Swedish question or search terms; nonblank, at most 4000 characters.
+
+*Minst 1 tecken, högst 4 000 tecken.*
+</ParamField>
+
+<ParamField body="limit" type="int" default="10">
+Maximum number of results, from 1 to 50.
+
+*Minst 1, högst 50.*
+</ParamField>
+
+<ParamField body="mode" type="&quot;hybrid&quot; | &quot;semantic&quot; | &quot;keyword&quot;" default="&quot;hybrid&quot;" />
+
+<ParamField body="sfs_number" type="string">
+Exact local SFS identifier to restrict every retrieval channel; empty searches all statutes.
+
+*Högst 100 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Search imported Swedish statutory text, optionally within one SFS statute. Does not search court reports or verify current legal status. Inspect fallback, coverage and truncation warnings; use get_provision to read matching wordings.

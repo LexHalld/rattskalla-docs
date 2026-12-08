@@ -1,0 +1,40 @@
+---
+title: "get_eu_provision"
+sidebarTitle: "get_eu_provision"
+description: "Läser en hel artikel eller ett helt skäl i GDPR."
+---
+
+
+{/* Genererad av scripts/export_mintlify_docs.py i legal-rag. Redigera inte för hand. */}
+
+<Badge>EU och JO</Badge> <Badge>Endast läsning</Badge> <Badge>Genererad ur koden</Badge>
+
+<Warning>**Inte öppen för alla än.** Rättskälla provas i liten skala och det finns ingen adress att ansluta till. [Gör en intresseanmälan](/snabbstart#intresseanmalan).</Warning>
+
+## Parametrar
+
+<ParamField body="number" type="string" required />
+
+<ParamField body="part" type="&quot;article&quot; | &quot;recital&quot;" default="&quot;article&quot;" />
+
+<ParamField body="version" type="&quot;&quot; | &quot;32016R0679&quot; | &quot;02016R0679-20160504&quot;" />
+
+<ParamField body="offset" type="int" default="0">
+*Minst 0, högst 9 223 372 036 854 775 807.*
+</ParamField>
+
+<ParamField body="length" type="int" default="12000">
+*Minst 1, högst 12 000.*
+</ParamField>
+
+<ParamField body="expected_version" type="string">
+Version returned by offset 0; required for offset &gt; 0. On content_changed discard earlier pages and restart at offset 0.
+
+*Högst 64 tecken.*
+</ParamField>
+
+## Beskrivning i koden
+
+Det här är texten som AI-chatten läser när den väljer verktyg. Den står på engelska i koden.
+
+> Read one whole GDPR article or recital. Default articles: 02016R0679-20160504 (includes later corrections); default recitals: original 32016R0679. No as-of or applicability determination. Follow next_offset with expected_version. Subparagraphs are not isolated.
