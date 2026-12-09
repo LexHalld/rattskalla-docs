@@ -113,7 +113,8 @@
             "group": "Översikt",
             "pages": [
               "skills/oversikt",
-              "skills/installera"
+              "skills/installera",
+              "skills/egna-skills"
             ]
           },
           {

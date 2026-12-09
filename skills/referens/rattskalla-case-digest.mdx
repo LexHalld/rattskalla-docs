@@ -12,13 +12,30 @@ description: "Skriver ett rättsfallskoncentrat på en sida: bakgrund, rättsfr�
 
 - **För:** Advokatbyråer, bolagsjurister, juridiska utredare
 - **Version:** `0.1.0-alpha.8`
+- **Revision:** `RD2-228347`
+- **Ursprung:** Rättskälla
+- **Ägare:** Rättskälla
+- **Granskning:** Inte granskad av jurist än
 - **Licens:** AGPL-3.0-only
 - **Mall för resultatet:** `assets/case-digest.md`
 
+## Källor skillen bygger på
+
+Skillen bygger på de här källorna. Texten bevakas mot Rättskällas samling. Ändras den fallerar testerna tills någon har läst skillen mot den nya texten.
+
+- NJA 2020 s. 951
+
+## Så prövas den
+
+Skillen följer [skill-kontraktet](/skills/egna-skills#kontraktet) och har 1 testfall med syntetiskt underlag och en lista över vad en granskare ska kunna se i svaret. Testfallen visar arbetssättet, inte att juridiken stämmer.
+
 ## Verktyg som skillen använder
 
+- [`additional_sources_status`](/mcp-verktyg/referens/additional_sources_status)
 - [`case_law_status`](/mcp-verktyg/referens/case_law_status)
 - [`get_case_law`](/mcp-verktyg/referens/get_case_law)
+- [`get_transitional_provisions`](/mcp-verktyg/referens/get_transitional_provisions)
+- [`list_sources`](/mcp-verktyg/referens/list_sources)
 - [`search_case_law`](/mcp-verktyg/referens/search_case_law)
 - [`verify_answer`](/mcp-verktyg/referens/verify_answer)
 

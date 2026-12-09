@@ -1,0 +1,39 @@
+---
+title: "Byråns egna skills"
+description: "Hur skillbyggaren gör byråns arbetsmoment till en skill som byrån äger, och vad varje skill måste klara."
+---
+
+<Warning>**Alpha – inte juridiskt granskad.** Skillbyggaren och kontrollerna finns i version `0.1.0-alpha.8` och är inte publicerade än.</Warning>
+
+En byrå har redan sina arbetssätt: checklistor, granskningsrutiner, standard-PM och det en seniorjurist brukar rätta i en juniors utkast. [Skillbyggaren](/skills/referens/rattskalla-skill-builder) gör ett sådant arbetsmoment till en skill. Varje rättsregel i skillen knyts till en källa som har lästs i Rättskälla, inte till vad AI-chatten minns.
+
+## Skillen är byråns
+
+En skill som skillbyggaren skriver tillhör byrån. Den får byrån som ägare och ursprunget *byrå*, och den läggs i byråns eget bibliotek med byråns egen licens. Den läggs aldrig i Rättskällas bibliotek. Rättskällas egna skills har Rättskälla som ägare.
+
+## Kontraktet
+
+Samma regler gäller för varje skill, oavsett om Rättskälla eller en byrå har skrivit den. En kontroll läser filerna och säger till när något saknas:
+
+- **Namn och beskrivning** som AI-chatten kan välja skillen efter.
+- **En mall för resultatet**, så att varje svar får samma form.
+- **En revision** som räknas fram ur skillens text. Samma revision betyder samma instruktioner.
+- **Den gemensamma källdisciplinen**, ordagrant: hur källorna läses, vad som är täckt och att svaret prövas med [`verify_answer`](/mcp-verktyg/referens/verify_answer) innan det lämnas.
+- **De källor skillen bygger på**, eller ett uttryckligt besked om att den inte bygger på någon särskild källa.
+- **Minst ett testfall**: en begäran, syntetiskt underlag och en lista över vad en granskare ska kunna se i svaret.
+
+Kontrollen ser bara det som syns i filerna. Om juridiken stämmer avgör en jurist.
+
+## Granskning
+
+Varje skill har en granskningsstatus. Den är *inte granskad* tills en jurist har läst skillen, och därefter står juristens namn och datum. Byråns bibliotek kan byggas så att bara granskade skills kommer med.
+
+## När lagen ändras
+
+De paragrafer och avgöranden en skill bygger på bevakas mot Rättskällas samling. Om texten ändras vid en ny import säger kontrollen till, och någon behöver läsa skillen mot den nya texten innan den används igen. Bevakningen ersätter inte den läsningen.
+
+## Det här kommer inte med
+
+- Klientuppgifter. Testfallen använder påhittat underlag.
+- Program. En skill är text och mallar, och inget körs när den läses in.
+- Ett löfte om rätt svar. Testfallen visar arbetssättet, inte att juridiken stämmer. Resultatet är underlag för juristens egen bedömning, inte juridisk rådgivning.
